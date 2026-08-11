@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "./fonts.css";
+@import "./theme.css";
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
