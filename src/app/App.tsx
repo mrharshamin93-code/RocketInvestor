@@ -5,7 +5,7 @@ import {
   BarChart2, Users, Globe, Lock, CheckCircle, AlertCircle,
   ArrowLeft, Crown,
 } from "lucide-react";
-import { BarChart, Bar, XAxis, Cell } from "recharts";
+import { BarChart, Bar, XAxis, Cell, Tooltip } from "recharts";
 
 // ── Types ────────────────────────────────────────────────────────────────────
 
